@@ -1,0 +1,14 @@
+{
+	"geode": "5.8.1",
+	"gd": {
+		"win": "2.2081"
+	},
+	"id": "erymanthus.pause_on_unfocus",
+	"name": "Pause on Unfocus",
+	"version": "v1.0.3",
+	"developer": "Erymanthus",
+	"description": "Pauses the game on unfocus. (Windows-only.)",
+	"tags": [
+		"gameplay", "enhancement"
+	]
+}
